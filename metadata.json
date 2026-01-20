@@ -1,0 +1,5 @@
+{
+  "name": "Gestione Corsisti UAS",
+  "description": "Un'applicazione professionale per la gestione dei partecipanti ai corsi di formazione per piloti di droni UAS, con supporto per esportazione Excel e mailing list.",
+  "requestFramePermissions": []
+}
